@@ -31,4 +31,6 @@
 <h3 align="center"><a href="https://github.com/khylo-org/khylo/blob/main/CHANGELOG.md">What's new</a> &nbsp;·&nbsp; <a href="https://github.com/khylo-org/khylo/issues">Report a problem</a></h3>
 <!-- /khylo-downloads -->
 
+<p align="center"><b>One Stream, Every Screen.</b> Everyone watching the same live channel shares one stream from your TV service, so eight TVs on the same game count as one.</p>
+
 <p align="center">Free software under the GNU General Public License v2.</p>
