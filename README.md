@@ -24,7 +24,7 @@
 
 <h2 align="center">Code</h2>
 
-<h3 align="center"><a href="https://github.com/khylo-org/khylo-server">Server</a> &nbsp;·&nbsp; <a href="https://github.com/khylo-org/khylo-web">Web app</a> &nbsp;·&nbsp; <a href="https://github.com/khylo-org/khylo-androidtv">Android TV app</a></h3>
+<h3 align="center"><a href="https://github.com/khylo-org/khylo-server">Server</a> &nbsp;·&nbsp; <a href="https://github.com/khylo-org/khylo-web">Web app</a> &nbsp;·&nbsp; <a href="https://github.com/khylo-org/khylo-androidtv">Android TV app</a> &nbsp;·&nbsp; <a href="https://github.com/khylo-org/khylo-desktop">Windows app</a></h3>
 
 <h2 align="center">More</h2>
 
